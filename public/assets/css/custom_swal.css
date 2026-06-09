@@ -1,0 +1,36 @@
+.swal2-modal {
+  font-family: "Poppins", sans-serif;
+  border-radius: 10px !important;
+}
+
+.swal2-title {
+  margin-top: 5px !important;
+  font-size: 1.25rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+.swal2-html-container {
+  font-size: 1.1rem !important;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  color: #575856;
+  margin-top: -10px !important;
+}
+
+.swal2-actions .swal2-styled {
+  width: 120px !important;
+  padding: 10px 10px !important;
+  font-size: 0.9rem !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.swal2-icon {
+  margin-top: 20px !important;
+}
+
+.swal-popup-custom {
+  padding-bottom: 50px !important;
+  border-radius: 0px !important;
+}
